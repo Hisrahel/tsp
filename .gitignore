@@ -1,0 +1,12 @@
+# Private configuration
+config.php
+
+# Environment files
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# Temporary files
+*.log
