@@ -1,0 +1,25 @@
+
+RewriteEngine On
+RewriteBase /tsp/
+
+# Redirect .php URLs to clean URLs
+RewriteCond %{THE_REQUEST} \s/+myproject/(.+?)\.php[\s?] [NC]
+RewriteRule ^(.+)\.php$ $1 [R=301,L]
+
+# Redirect .html URLs to clean URLs
+RewriteCond %{THE_REQUEST} \s/+myproject/(.+?)\.html[\s?] [NC]
+RewriteRule ^(.+)\.html$ $1 [R=301,L]
+
+# Internally load PHP files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L]
+
+# Internally load HTML files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+DirectoryIndex index.php index.html
