@@ -1,3 +1,3 @@
 <?php
-header("Location: log");
+header("Location: login");
 exit();
